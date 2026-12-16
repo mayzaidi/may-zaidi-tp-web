@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 3rem 1rem;
+  background: #651629;
+  color: #27171d;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background: #fbf8f6;
+  border-radius: 12px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  color: #7a1f35;
+  line-height: 1.1;
+}
+
+h2 {
+  margin: 2rem 0 0.5rem;
+  font-size: 1.2rem;
+}
+
+.scores {
+  display: flex;
+  gap: 12px;
+}
+
+.scores p {
+  flex: 1;
+  margin: 1rem 0;
+  padding: 10px;
+  background: #fbeef0;
+  border: 1px solid #f2b6c2;
+  border-radius: 12px;
+}
+
+.scores strong {
+  display: block;
+  font-size: 2.5rem;
+  line-height: 1.1;
+}
+
+.choix {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+button {
+  padding: 10px 16px;
+  border: 2px solid #7a1f35;
+  border-radius: 30px;
+  background: #7a1f35;
+  color: #ffffff;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.choix button {
+  padding: 1rem 4px;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #7a1f35;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.choix button:hover:enabled {
+  background: #fbeef0;
+  transform: translateY(-4px);
+}
+
+.choix button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.choix span {
+  display: block;
+  font-size: 2.8rem;
+}
+
+.resultat {
+  min-height: 6rem;
+  margin: 1rem 0;
+}
+
+.resultat p {
+  margin: 4px 0;
+}
+
+#message {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+#message.gagne {
+  color: #1d6b32;
+}
+
+#message.perdu {
+  color: #b00018;
+}
+
+#message.animation {
+  animation: apparition 0.4s;
+}
+
+@keyframes apparition {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+#historique {
+  max-height: 12rem;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+#historique li {
+  padding: 6px 0;
+  border-bottom: 1px solid #e8dcdd;
+}
+
+@media (max-width: 420px) {
+  body {
+    padding: 1.5rem 0.5rem;
+  }
+
+  main {
+    padding: 1rem;
+  }
+
+  .choix {
+    gap: 6px;
+  }
+
+  .choix button {
+    font-size: 0.9rem;
+  }
+}
