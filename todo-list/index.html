@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma to-do list</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ma to-do list</h1>
+    </header>
+
+    <section aria-label="Mes tâches">
+      <form id="formulaire" novalidate>
+        <label for="nouvelle-tache">Nouvelle tâche</label>
+        <div class="ligne">
+          <input type="text" id="nouvelle-tache" placeholder="Ex : réviser SQL" autocomplete="off">
+          <button type="submit">Ajouter</button>
+        </div>
+        <p class="erreur" id="erreur" role="alert"></p>
+      </form>
+
+      <nav class="filtres" aria-label="Filtrer les tâches">
+        <button type="button" data-filtre="toutes" class="actif">Toutes</button>
+        <button type="button" data-filtre="actives">Actives</button>
+        <button type="button" data-filtre="terminees">Terminées</button>
+      </nav>
+
+      <ul id="liste"></ul>
+      <p id="compteur" role="status"></p>
+    </section>
+  </main>
+</body>
+</html>
